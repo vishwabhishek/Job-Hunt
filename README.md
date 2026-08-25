@@ -6,11 +6,11 @@ An open-source, automated developer recruitment intelligence and agentic outreac
 
 ## 🌟 Key Capabilities
 
-1. **Multi-Platform Scraping & Lead OSINT**:
+1. **Multi-Platform Scraping & Lead Sourcing**:
    - **LinkedIn Freshers & Interns Scraper**: Scrapes 100% fresher/entry-level tech postings (`f_E=1,2`) with negative keyword filtering.
    - **GitHub Scout Engine**: Scrapes GitHub organizations, developers, and tech teams by location and language.
-   - **Scout OSINT Suite (`Scout/`)**: Interactive CLI tool for profile and email extraction across LinkedIn, GitHub, Instagram, YouTube, and TikTok.
    - **GIFT City & Local Tech Hub Sourcing**: Scrapes RoC, SEZ units, and boutique software houses.
+   - **Live Job Portal Scrapers**: Automated crawling of tech roles across job boards.
 
 2. **5-Layer Zero-Bounce Email Intelligence Engine**:
    - Deep crawls company websites (`/about`, `/contact`, `/careers`, `/team`) for published mailboxes.
@@ -47,11 +47,6 @@ An open-source, automated developer recruitment intelligence and agentic outreac
 ├── docs/                                  # 📄 PLAYBOOKS & TEMPLATES
 │   ├── JOB_HUNT_PLAYBOOK_AND_IDEAS.md    # Multi-channel recruitment strategies
 │   └── Candidate_Profile_Ground_Truth.example.md
-│
-├── Scout/                                 # 🛰️ MULTI-PLATFORM OSINT & LEAD GENERATION
-│   ├── scout.py                           # Interactive CLI tool
-│   ├── app/scrapers/                      # Platform modules (GitHub, LinkedIn, etc.)
-│   └── requirements.txt
 │
 ├── src/                                   # 💻 CORE SCRAPERS & AUTOMATION ENGINES
 │   ├── scrapers/                          # Scrapers (LinkedIn, GitHub Scout, Job Portals)
@@ -90,13 +85,12 @@ An open-source, automated developer recruitment intelligence and agentic outreac
 
 ### 1. Clone & Setup Virtual Environment
 ```bash
-git clone <your-repo-url>
-cd "Data Scapping"
+git clone https://github.com/vishwabhishek/Job-Hunt.git
+cd Job-Hunt
 
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-pip install -r Scout/requirements.txt
 ```
 
 ### 2. Configure Credentials & Settings
@@ -106,16 +100,9 @@ cp email_config.example.json email_config.json
 
 # Setup LinkedIn Authentication
 cp linkedin_auth_state.example.json linkedin_auth_state.json
-
-# Setup Scout Environment
-cp Scout/.env.example Scout/.env
 ```
 
 ### 3. Run Tools
-* **Launch Scout Lead Generation CLI**:
-  ```bash
-  cd Scout && python3 scout.py
-  ```
 * **Run GitHub Tech Scout**:
   ```bash
   python3 src/scrapers/scout_ahmedabad_tech.py
