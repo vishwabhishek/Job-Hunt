@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Full Stack / Python Developer - Resume</title>
+<style>
+  @page {
+    size: A4;
+    margin: 12mm 15mm 12mm 15mm;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #111111;
+    background-color: #ffffff;
+    line-height: 1.35;
+    font-size: 9.5pt;
+  }
+  
+  /* Header Section */
+  .header {
+    text-align: center;
+    border-bottom: 1.5px solid #111111;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+  .header h1 {
+    font-size: 19pt;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #000000;
+    margin-bottom: 3px;
+  }
+  .header .title {
+    font-size: 10pt;
+    font-weight: 600;
+    color: #222222;
+    margin-bottom: 4px;
+    letter-spacing: 0.3px;
+  }
+  .header .contact-info {
+    font-size: 8.5pt;
+    color: #333333;
+  }
+  .header .contact-info a {
+    color: #111111;
+    text-decoration: none;
+  }
+  .header .contact-info span {
+    margin: 0 4px;
+    color: #777777;
+  }
+
+  /* Section Styling */
+  .section {
+    margin-bottom: 9px;
+  }
+  .section-title {
+    font-size: 10pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #000000;
+    border-bottom: 1px solid #222222;
+    padding-bottom: 2px;
+    margin-bottom: 5px;
+  }
+
+  /* Summary */
+  .summary-text {
+    text-align: justify;
+    font-size: 9pt;
+    line-height: 1.35;
+    color: #222222;
+  }
+
+  /* Education / Experience / Projects Items */
+  .item {
+    margin-bottom: 6px;
+  }
+  .item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 9.5pt;
+  }
+  .item-title {
+    font-weight: 700;
+    color: #000000;
+  }
+  .item-subtitle {
+    font-weight: 600;
+    color: #333333;
+    font-size: 9pt;
+  }
+  .item-date {
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: #444444;
+    text-align: right;
+  }
+  .item-location {
+    font-size: 8.5pt;
+    color: #555555;
+    font-style: italic;
+  }
+
+  /* Bullet points */
+  ul.bullets {
+    list-style-type: disc;
+    padding-left: 14px;
+    margin-top: 2px;
+  }
+  ul.bullets li {
+    font-size: 8.8pt;
+    line-height: 1.35;
+    color: #222222;
+    margin-bottom: 2px;
+    text-align: justify;
+  }
+  ul.bullets li strong {
+    color: #000000;
+    font-weight: 600;
+  }
+
+  /* Skills Grid */
+  .skills-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .skills-table td {
+    font-size: 8.8pt;
+    padding: 1.5px 0;
+    vertical-align: top;
+  }
+  .skills-table .skill-category {
+    font-weight: 700;
+    color: #000000;
+    width: 22%;
+  }
+  .skills-table .skill-list {
+    color: #222222;
+    width: 78%;
+  }
+
+  /* Certifications & Achievements */
+  .cert-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+  .cert-item {
+    font-size: 8.8pt;
+    color: #222222;
+  }
+  .cert-item strong {
+    color: #000000;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Full Stack / Python Developer</h1>
+    <div class="title">Data Analyst | Business Analyst | Data Science Specialist</div>
+    <div class="contact-info">
+      Ahmedabad, Gujarat, India
+      <span>•</span>
+      +91 9876543210
+      <span>•</span>
+      <a href="mailto:your_email@example.com">your_email@example.com</a>
+      <span>•</span>
+      <a href="https://www.linkedin.com/in/your-profile/">linkedin.com/in/abhishek-vishwakarma</a>
+      <span>•</span>
+      <a href="https://github.com/your-github-profile">github.com/vishwabhishek</a>
+    </div>
+  </div>
+
+  <!-- Professional Summary -->
+  <div class="section">
+    <div class="section-title">Professional Summary</div>
+    <p class="summary-text">
+      Analytical and results-driven Computer Science undergraduate with hands-on expertise in Data Analysis, SQL Query Optimization, Python Data Modeling, Machine Learning, and Business Intelligence (Power BI, Tableau). Proven track record in developing end-to-end analytical pipelines, exploratory data analysis (EDA), predictive analytics, and executive dashboards that translate complex datasets into actionable strategic decisions.
+    </p>
+  </div>
+
+  <!-- Technical Skills -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <table class="skills-table">
+      <tr>
+        <td class="skill-category">Languages & DBs:</td>
+        <td class="skill-list">Python (Pandas, NumPy, SciPy), SQL (MySQL, PostgreSQL), MongoDB, JavaScript, Bash</td>
+      </tr>
+      <tr>
+        <td class="skill-category">Data & BI Tools:</td>
+        <td class="skill-list">Power BI, Tableau, Advanced Excel (VLOOKUP, Pivot Tables, Dashboards), Matplotlib, Seaborn, Plotly</td>
+      </tr>
+      <tr>
+        <td class="skill-category">Analytics & ML:</td>
+        <td class="skill-list">Exploratory Data Analysis (EDA), Statistical Modeling, Feature Engineering, Regression, Classification, Scikit-Learn</td>
+      </tr>
+      <tr>
+        <td class="skill-category">Tools & Workflows:</td>
+        <td class="skill-list">Git, GitHub, Jupyter Notebook, Google Colab, Linux (Ubuntu), Docker, Web Scraping (Playwright, BeautifulSoup)</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Technical Projects -->
+  <div class="section">
+    <div class="section-title">Key Analytics & Data Science Projects</div>
+
+    <!-- Project 1 -->
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Customer Churn Prediction & Risk Analysis System</span>
+        <span class="item-date">Python | Scikit-Learn | Pandas | EDA</span>
+      </div>
+      <ul class="bullets">
+        <li>Built an end-to-end predictive modeling pipeline to identify high-risk customer segments using demographic and behavioral datasets.</li>
+        <li>Conducted data cleaning, feature encoding, outlier detection, and comparative evaluation across <strong>Random Forest, XGBoost, and Logistic Regression</strong>.</li>
+        <li>Achieved <strong>high predictive accuracy and recall</strong> via hyperparameter tuning (GridSearchCV), delivering automated risk scores to power proactive retention campaigns.</li>
+      </ul>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Sales Performance & Revenue Intelligence Dashboard</span>
+        <span class="item-date">Power BI | SQL | Advanced Excel</span>
+      </div>
+      <ul class="bullets">
+        <li>Designed a multi-page interactive business dashboard monitoring monthly revenue, regional margin contributions, and product KPIs.</li>
+        <li>Constructed complex <strong>SQL extraction queries and DAX measures</strong> with dynamic slicers, drill-down hierarchies, and trend forecasting.</li>
+        <li>Automated weekly sales performance reporting, decreasing manual reporting turnaround by <strong>75%</strong>.</li>
+      </ul>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Crime Trends & Geospatial Pattern Analytics Platform</span>
+        <span class="item-date">Python | Geospatial Analytics | Streamlit</span>
+      </div>
+      <ul class="bullets">
+        <li>Engineered a spatial-temporal analytics engine to analyze multi-year incident records and identify high-density crime hotspots.</li>
+        <li>Generated interactive geospatial heatmaps and statistical trend models to assist resource allocation and predictive pattern mapping.</li>
+      </ul>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Real-Time SMS Spam Classification System</span>
+        <span class="item-date">Python | NLP | Scikit-Learn | Streamlit</span>
+      </div>
+      <ul class="bullets">
+        <li>Implemented an NLP text classification system utilizing tokenization, TF-IDF vectorization, and Support Vector Machines (SVM).</li>
+        <li>Deployed an interactive web interface with sub-100ms inference time for instant message validation.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Experience & Virtual Internships -->
+  <div class="section">
+    <div class="section-title">Experience & Virtual Programs</div>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Data Analytics & Business Intelligence Programs</span>
+        <span class="item-date">Forage Virtual Experience Programs</span>
+      </div>
+      <ul class="bullets">
+        <li>Completed hands-on simulation modules in data cleaning, SQL exploratory analysis, and executive dashboard presentation.</li>
+        <li>Synthesized multi-dimensional business requirements into data models and actionable stakeholder summaries.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Education -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Bachelor of Technology (B.Tech) – Computer Science & Engineering</span>
+        <span class="item-date">2023 – 2027 (Expected)</span>
+      </div>
+      <div class="item-subtitle">Rai University, Ahmedabad, Gujarat &nbsp;|&nbsp; <strong>CGPA: 7.42 / 10</strong></div>
+      <div style="font-size: 8.5pt; color: #444444; margin-top: 2px;">
+        <strong>Relevant Coursework:</strong> Database Management Systems (DBMS), Data Structures & Algorithms, Statistics & Probability, Machine Learning, Business Intelligence, Data Mining.
+      </div>
+    </div>
+  </div>
+
+  <!-- Certifications & Achievements -->
+  <div class="section">
+    <div class="section-title">Certifications & Honors</div>
+    <ul class="bullets">
+      <li><strong>Google Data Analytics Professional Certificate</strong> (In Progress) &nbsp;|&nbsp; <strong>SQL & Python for Data Science</strong> &nbsp;|&nbsp; <strong>Power BI Data Analytics</strong></li>
+      <li><strong>Hackathon Competitor</strong>: Active participant in national-level AI and Data Analytics Hackathons and technical challenges.</li>
+      <li><strong>Open Source Contributor</strong>: Active maintainer of open data pipelines and ML repositories on GitHub.</li>
+    </ul>
+  </div>
+
+</body>
+</html>

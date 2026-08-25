@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "li_at",
+      "value": "YOUR_LINKEDIN_LI_AT_SESSION_COOKIE",
+      "domain": ".www.linkedin.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": []
+}

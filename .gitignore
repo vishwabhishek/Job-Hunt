@@ -1,0 +1,57 @@
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Sensitive Configuration & Credentials
+email_config.json
+*.env
+.env*
+!.env.example
+linkedin_auth_state.json
+portal_auth_state.json
+
+# Local Browser Sessions & Authentication Data
+linkedin_browser_session/
+portal_browser_session/
+*browser_session/
+
+# Logs & Audit Traces
+*.log
+*.log.*
+outputs/reports_and_states/*.log
+
+# Personal Resume PDFs (Keep HTML templates tracked)
+*.pdf
+outputs/resumes/*.pdf
+
+# Local Application State & Recruiter Records
+outputs/reports_and_states/*_state.json
+outputs/reports_and_states/bounced_emails_blacklist.json
+outputs/reports_and_states/recruiter_positive_replies.json
+bounced_emails_blacklist.json
+linkedin_applied_state.json
+portal_applied_state.json
+recovered_state.json
+recruiter_positive_replies.json
+campaign_github_scout_state.json
+
+# Personal Candidate Profiles (Keep .example.md tracked)
+Candidate_Profile_Ground_Truth.md
+
+# IDE & OS Specific
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,383 @@
+{
+  "total_bounces_analyzed": 41,
+  "bounces": [
+    {
+      "recipient": "anil.chandra@thoughtspot.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 03:30:59 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "anrastogi@enhanceit.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 03:27:43 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "anand@hubilo.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 03:25:34 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "anand.r@whatarage.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 03:24:27 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "amrita.singh@itbd.net",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 03:21:09 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "amrita.singh@cogentinfo.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 03:20:04 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "amrita.cheema@loconav.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 03:18:47 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "akishore@dimagi.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 03:17:52 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "info@thetrivox.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 02:22:05 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "dolinehra@gmail.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 02:19:53 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "pooja@content-whale.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 02:15:34 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "arshdeep.hr@sonavibrators.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 02:09:01 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "ameesha.yadav@white-force.in",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 02:06:59 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "lokesh.dhingra1@in.ey.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 02:05:01 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "priyankashu@flock.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 01:25:37 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "imrannd@skoruz.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 01:21:01 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "dipalichavan@credenceanalytics.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 01:18:33 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "ksolanki@woyce.io",
+      "category": "Relay Access Denied",
+      "reason": "The recipient server rejected relay access for foreign domains.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 00:33:49 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "priyanshi@gujaratterce.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 00:31:36 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "Chaitanya.sonavane@sodexo.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 00:27:22 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "careers@rysun.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 00:17:34 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "contact@flythenest.in",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 00:10:51 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "info@rubixe.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 00:08:49 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "info@byteprophecy.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 00:06:20 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "info@brainybeam.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 00:03:22 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "contact@hexylon.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Tue, 18 Aug 2026 00:01:23 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "contact@intency.in",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Mon, 17 Aug 2026 23:58:11 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "info@royaltechnosoft.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Mon, 17 Aug 2026 23:53:01 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "contact@riveredgeanalytics.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Mon, 17 Aug 2026 22:03:35 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "info@www.vnurture.in",
+      "category": "Relay Access Denied",
+      "reason": "The recipient server rejected relay access for foreign domains.",
+      "diagnostic_snippet": "",
+      "date": "Mon, 17 Aug 2026 21:28:59 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "info@dataflexanalytics.com",
+      "category": "Relay Access Denied",
+      "reason": "The recipient server rejected relay access for foreign domains.",
+      "diagnostic_snippet": "",
+      "date": "Mon, 17 Aug 2026 21:12:31 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "info@maxgentechnologies.com.",
+      "category": "Domain Expired / No MX Records",
+      "reason": "The company domain has expired, changed names, or no longer has active mail exchanger (MX) records configured.",
+      "diagnostic_snippet": "",
+      "date": "Mon, 17 Aug 2026 20:50:22 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "info@waytocode.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "DNS type 'mx' lookup of waytocode.com responded with code NOERROR",
+      "date": "Mon, 17 Aug 2026 13:10:53 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "manav@circleback.ai",
+      "category": "Security Firewall / Anti-Spam Policy",
+      "reason": "The recipient company's corporate gateway rejected the incoming email due to internal security/DMARC policy filters.",
+      "diagnostic_snippet": "",
+      "date": "Wed, 29 Jul 2026 03:44:38 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "no-reply.neet.nta@nic.in",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Mon, 27 Jul 2026 03:35:06 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "laxmienterprises465@gmail.com.",
+      "category": "Mailbox Storage Full",
+      "reason": "The recipient's mailbox is completely full and cannot receive any new messages.",
+      "diagnostic_snippet": "",
+      "date": "Sat, 27 Dec 2025 06:29:28 -0800 (PST)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "noreply@ubicrm.co.in",
+      "category": "Relay Access Denied",
+      "reason": "The recipient server rejected relay access for foreign domains.",
+      "diagnostic_snippet": "",
+      "date": "Sat, 21 Jun 2025 18:47:58 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "Unknown Address",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Wed, 26 Mar 2025 09:02:26 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "ru230463@raiuniversity.edu",
+      "category": "Security Firewall / Anti-Spam Policy",
+      "reason": "The recipient company's corporate gateway rejected the incoming email due to internal security/DMARC policy filters.",
+      "diagnostic_snippet": "",
+      "date": "Mon, 29 Jul 2024 02:59:01 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "rajat.solanki@raiuniversity.com.",
+      "category": "General Delivery Failure",
+      "reason": "Message undelivered.",
+      "diagnostic_snippet": "",
+      "date": "Fri, 15 Dec 2023 03:02:40 -0800 (PST)",
+      "subject": "Delivery Status Notification (Failure)"
+    },
+    {
+      "recipient": "onlineadmissionhel@gmail.com",
+      "category": "Mailbox Non-Existent (Inactive/Resigned Employee)",
+      "reason": "The email account does not exist on the company server. The employee or recruiter likely left the organization, or the alias was discontinued.",
+      "diagnostic_snippet": "",
+      "date": "Fri, 16 Jun 2023 03:06:19 -0700 (PDT)",
+      "subject": "Delivery Status Notification (Failure)"
+    }
+  ],
+  "recruiter_replies": [
+    {
+      "from": "<postmaster@perforce.com>",
+      "subject": "Undeliverable: Data Analyst & Business Intelligence Trainee |\r\n Full Stack / Python Developer (Immediate Joiner)",
+      "date": "Tue, 18 Aug 2026 10:32:56 +0000",
+      "preview": "[https://products.office.com/en-us/CMSImages/Office365Logo_Orange.png?version=b8d100a9-0a8b-8e6a-88e1-ef488fee0470] Your message to angel.mathew@perforce.com couldn't be delivered. angel.mathew wasn't"
+    },
+    {
+      "from": "<postmaster@utthunga.com>",
+      "subject": "Undeliverable: Data Analyst & Business Intelligence Trainee |\r\n Full Stack / Python Developer (Immediate Joiner)",
+      "date": "Tue, 18 Aug 2026 10:26:03 +0000",
+      "preview": "[https://products.office.com/en-us/CMSImages/Office365Logo_Orange.png?version=b8d100a9-0a8b-8e6a-88e1-ef488fee0470] Your message to amulya.ms@utthunga.com couldn't be delivered. amulya.ms wasn't found"
+    },
+    {
+      "from": "Unstop Events <updates@unstop.email>",
+      "subject": "Hurry Up: The Treasure Hunt Round is Live! | TVS Credit E.P.I.C 8.0\u2014\u00a0IT Challenge",
+      "date": "Tue, 18 Aug 2026 09:47:29 +0000",
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" /> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> <title>General</title> <meta name="
+    },
+    {
+      "from": "Kritika Anant - Backup <kritika.anant@ustechsolutionsinc.com>",
+      "subject": "Automatic reply: Application: Data Analyst / Business Analyst\r\n (Immediate Joiner / Trainee) | Full Stack / Python Developer",
+      "date": "Tue, 18 Aug 2026 08:58:26 +0000",
+      "preview": "This email is not monitored. Please forward your email to yogesh@ustechsolutionsinc.com ***** DISCLAIMER: The information contained in this email or its attachments is confidential and may be legally "
+    },
+    {
+      "from": "\"Career .\" <career@droom.in>",
+      "subject": "Droom | We have received your email Re: Application: Data Analyst / Business Analyst (Immediate Joiner / Trainee) | Full Stack / Python Developer | Gurugram",
+      "date": "Tue, 18 Aug 2026 01:31:39 -0700",
+      "preview": "<div dir=\"ltr\"><div><table width=\"700\" align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"font-size:16px;overflow:hidden;font-family:Roboto,sans-serif;color:rgb(102,102,102);line-height:"
+    },
+    {
+      "from": "Gayatri Pilla <Gayatri.Pilla@apexon.com>",
+      "subject": "Automatic reply: Application: Data Analyst / Business Analyst\r\n (Immediate Joiner / Trainee) | Full Stack / Python Developer",
+      "date": "Tue, 18 Aug 2026 08:20:49 +0000",
+      "preview": "\ufeff Hi, I am out of office with no access to emails, kindly expect delay in response. Regards Gayatri This electronic message and all contents contain information from Apexon which may be privileged, co"
+    },
+    {
+      "from": "\"Indeed\" <donotreply@jobalert.indeed.com>",
+      "subject": "Engineer I at Diversio. 5 more remote software engineer internship jobs",
+      "date": "Tue, 18 Aug 2026 08:07:01 +0000",
+      "preview": "Indeed Job Alert 6 new remote software engineer internship vacancies Jobs 1-6 of 6 new jobs See matching results on Indeed: https://in.indeed.com/jobs?q=remote+software+engineer+internship&hl=en&from="
+    },
+    {
+      "from": "Unstop Events <updates@unstop.email>",
+      "subject": "Treasure Hunt to go live today! | TVS Credit E.P.I.C 8.0",
+      "date": "Tue, 18 Aug 2026 07:39:26 +0000",
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" /> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> <title>General</title> <meta name="
+    }
+  ]
+}
